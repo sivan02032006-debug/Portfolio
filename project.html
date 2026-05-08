@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+    background: radial-gradient(circle at top, #f5f6fa, #ffffff);
+    color:#1f2937;
+}
+
+.navbar{
+    background:#000101;
+}
+
+.navbar-brand{
+    font-size:32px;
+    font-weight:700;
+}
+
+.nav-link{
+    color:#fff;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#0dcaf0;
+}
+
+.project-card{
+    background:#ffffff;
+    border-radius:18px;
+    padding:38px 28px;
+    text-align:center;
+    box-shadow:0 12px 30px rgba(0,0,0,0.12);
+    transition:all 0.35s ease;
+    position:relative;
+    overflow:hidden;
+    height:100%;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(0,0,0,0.18);
+}
+
+.project-icon{
+    font-size:42px;
+    color:#4f46e5;
+    margin-bottom:18px;
+}
+
+.project-bg-icon{
+    position:absolute;
+    bottom:-30px;
+    right:-20px;
+    font-size:130px;
+    color:rgba(0,0,0,0.04);
+    z-index:0;
+}
+
+.project-card *:not(.project-bg-icon){
+    position:relative;
+    z-index:1;
+}
+
+.btn-purple{
+    background:linear-gradient(90deg,#4f46e5,#000000);
+    border:none;
+    color:white;
+    border-radius:30px;
+    padding:10px 30px;
+}
+
+.btn-purple:hover{
+    opacity:0.9;
+}
+
+footer{
+    background:#020617;
+    text-align:center;
+    padding:12px;
+    margin-top:40px;
+    font-size:14px;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark px-5 py-3">
+    <a class="navbar-brand" href="homepage.html">
+        <i class="bi bi-code-slash"></i> Portfolio
+    </a>
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-3">
+            <li class="nav-item"><a class="nav-link" href="homepage.html"><i class="bi bi-house-fill"></i> Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="profile.html"><i class="bi bi-person-fill"></i> Profile</a></li>
+            <li class="nav-item"><a class="nav-link" href="project.html"><i class="bi bi-kanban-fill"></i> Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="quickmessage.html"><i class="bi bi-chat-dots-fill"></i> Quick Message</a></li>
+        </ul>
+    </div>
+</nav>
+
+<hr class="text-light">
+<div class="container py-5">
+    <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+                <i class="bi bi-globe project-bg-icon text-dark"></i>
+                <i class="bi bi-layout-text-window project-icon text-dark"></i>
+                <h5 style="color: #59595a;">Subscription Plan Page</h5>
+                <p class="opacity-75" style="color: #59595a;">HTML, CSS, Bootstrap</p>
+                     <a href="payment.html" class="btn btn-purple">Click Here </a>               
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+                <i class="bi bi-pencil-square project-bg-icon text-dark"></i>
+                <i class="bi bi-palette project-icon text-dark"></i>
+                <h5 style="color: #59595a;">Portfolio Design</h5>
+                <p class="opacity-75" style="color: #59595a;">Figma UI/UX Design</p>
+                     <a href="https://www.figma.com/proto/Jq100piJyMsPZl8VprbhrD/PORTFOLIO?node-id=28-30&starting-point-node-id=28%3A30&t=3N5UPKq3BYmaYmLf-1" class="btn btn-purple">Click Here </a>               
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+                <i class="bi bi-instagram project-bg-icon text-dark"></i>
+                <i class="bi bi-instagram project-icon text-dark"></i>
+                <h5 style="color: #59595a;">Instagram Page</h5>
+                <p class="opacity-75" style="color: #59595a;">Figma UI/UX Design</p>
+                     <a href="https://www.figma.com/proto/Ic9KWkZ1QLbjAMz8LrM4Ax/figma-instagram-design?node-id=9-35&p=f&m=draw&scaling=scale-down&content-scaling=fixed&page-id=9%3A33&starting-point-node-id=9%3A35&t=MqXPTcKpfmnnNRXJ-1" class="btn btn-purple">In Progress</a>               
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+                <i class="bi bi-building project-bg-icon text-dark"></i>
+                <i class="bi bi-award project-icon text-dark"></i>
+                <h5 style="color: #59595a;">Real Estate Management System Webapplication</h5>
+                <p class="opacity-75" style="color: #59595a;">
+                    Frontend: HTML, CSS, Bootstrap<br>
+                    Backend: PHP & MySQL
+                </p>
+                     <a href="" class="btn btn-purple">In Progress </a>               
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="project-card">
+                <i class="bi bi-image project-bg-icon text-dark"></i>
+                <i class="bi bi-file-earmark-image project-icon text-dark"></i>
+                <h5 style="color: #59595a;">Poster Designs</h5>
+                <p class="opacity-75" style="color: #59595a;">Figma UI/UX Design</p>
+                     <a href="https://www.figma.com/proto/HQc8TyYyYjg1ht88F0hJUL/23-UCS-121-SIVAN-P-s-team-library?node-id=1-222&t=STA4re10gXsbrTYA-1" class="btn btn-purple" >Click Here </a>               
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+        <div class="project-card">
+            <i class="bi bi-building project-bg-icon text-dark"></i>
+            <i class="bi bi-globe project-icon text-dark"></i>
+            <h5 style="color: #59595a;">College Website</h5>
+            <p class="opacity-75" style="color: #59595a;">Built using Google Sites</p>
+            <a href="https://sites.google.com/loyolacollege.edu/college" class="btn btn-purple" >Click Here</a>
+        </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+        <div class="project-card">
+            <i class="bi bi-map project-bg-icon text-dark"></i>
+            <i class="bi bi-geo-alt project-icon text-dark"></i>
+            <h5 style="color: #59595a;">Tamil Nadu Famous Places</h5>
+            <p class="opacity-75" style="color: #59595a;">Built using Google Sites</p>
+            <a href="https://sites.google.com/loyolacollege.edu/bestplace" class="btn btn-purple" >Click Here</a>
+        </div>
+    </div>
+    
+
+    </div>
+</div>
+
+<footer>
+<marquee>
+© 2025 Sivan | Portfolio |
+<i class="bi bi-envelope-at-fill"></i>
+<a href="mailto:sivan02032006@gmail.com" class="text-light ms-1">Email:sivan02032006@gmail.com</a> |
+<i class="bi bi-telephone-fill"></i>
+<a href="tel:+917639868229" class="text-light ms-1">Phone:+917639868229</a> |
+<i class="bi bi-linkedin"></i>
+<a href="https://www.linkedin.com/in/sivan-p-7a7640330" class="text-light ms-1">LinkedIn</a>
+</marquee>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
